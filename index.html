@@ -462,6 +462,35 @@ html.anim .gal.focus img{filter:none;transform:none;}
 @media (prefers-reduced-motion:reduce){
   .photo img,.meet::after,.ext::after,.stars i,.stay h2 .zz,.cd-lb i,.meet .lb .pl::after{animation:none !important;}
 }
+/* ---------- survey CTA ---------- */
+.survey{position:relative;display:block;margin-top:26px;padding:18px 18px 16px;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;
+  background:linear-gradient(145deg,rgba(255,138,76,.26),rgba(255,138,76,.06) 62%),rgba(13,15,77,.55);
+  border:1px solid rgba(255,138,76,.7);box-shadow:0 10px 28px rgba(255,138,76,.18);transition:transform .15s,box-shadow .2s;}
+.survey:hover{box-shadow:0 14px 34px rgba(255,138,76,.3);}
+.survey:active{transform:scale(.985);}
+.survey:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+.survey .slate{position:absolute;left:0;right:0;top:0;height:9px;
+  background:repeating-linear-gradient(-45deg,var(--org) 0 12px,#1a1460 12px 24px);opacity:.9;}
+.survey .lb{display:flex;justify-content:space-between;align-items:center;margin:6px 0 0;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.2em;color:var(--org);}
+.survey .lb span:last-child{color:var(--ink-3);letter-spacing:.12em;}
+.survey .hd{display:block;margin:10px 0 0;font-size:23px;font-weight:900;letter-spacing:-.02em;line-height:1.25;}
+.survey .hd em{font-style:normal;font-family:var(--script);font-weight:400;color:var(--org);font-size:.95em;margin-left:6px;letter-spacing:0;}
+.survey .mt{display:block;margin:6px 0 0;font-size:13.5px;line-height:1.6;color:var(--ink-2);}
+.survey .stars5{display:flex;gap:5px;margin:12px 0 0;color:var(--org);}
+.survey .stars5 svg{width:18px;height:18px;}
+.survey .btn{position:relative;display:flex;align-items:center;justify-content:space-between;margin:14px 0 0;padding:14px 16px;border-radius:13px;overflow:hidden;
+  background:linear-gradient(90deg,var(--org),#ffc49e);color:#1a1460;font-size:16px;font-weight:900;letter-spacing:-.01em;}
+.survey .btn i{flex:none;width:30px;height:30px;border-radius:50%;background:#1a1460;color:var(--org);display:grid;place-items:center;}
+.survey .btn i svg{width:14px;height:14px;}
+.survey .btn::after{content:"";position:absolute;top:0;bottom:0;left:-40%;width:30%;transform:skewX(-20deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);}
+.anim .survey .btn::after{animation:shine 3.2s ease-in-out infinite;}
+@keyframes shine{0%,55%{left:-40%;}100%{left:130%;}}
+.anim .survey .stars5 svg{animation:twinkle 2.4s ease-in-out infinite;}
+.survey .stars5 svg:nth-child(2){animation-delay:.15s}.survey .stars5 svg:nth-child(3){animation-delay:.3s}
+.survey .stars5 svg:nth-child(4){animation-delay:.45s}.survey .stars5 svg:nth-child(5){animation-delay:.6s}
+@keyframes twinkle{0%,70%,100%{transform:none;}80%{transform:scale(1.25) rotate(8deg);}}
+@media (prefers-reduced-motion:reduce){.survey .btn::after,.survey .stars5 svg{animation:none !important;}}
 </style>
 <script>
 (function(){try{var r=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -699,6 +728,15 @@ if(!r)document.documentElement.classList.add('anim');}catch(e){}})();
     <p><span class="bang">!</span><span>차량이 함께 출발하니 <b>집결 시간을 꼭 지켜 주세요.</b></span></p>
     <p><span class="bang">!</span><span>세부 일정은 현장 상황에 따라 바뀔 수 있습니다.</span></p>
   </div>
+
+  <a class="survey reveal" href="https://forms.gle/73ZKoYyg8G6NBnnk7" target="_blank" rel="noopener">
+    <span class="slate" aria-hidden="true"></span>
+    <span class="lb"><span>● THAT'S A WRAP</span><span>약 3분 · 익명</span></span>
+    <span class="hd">이틀간의 견학, 어떠셨나요?<em aria-hidden="true">Cut!</em></span>
+    <span class="mt">견학을 마친 뒤 만족도 조사에 참여해 주세요.<br>보내주신 의견은 다음 교육을 준비하는 데 반영됩니다.</span>
+    <span class="stars5" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></span>
+    <span class="btn">만족도 조사 참여하기<i aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l5 5-5 5"/></svg></i></span>
+  </a>
 
   <div class="contact">
     <span class="lb">문의</span>
